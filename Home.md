@@ -38,15 +38,15 @@ We welcome contributions! Please see our [[Contributing Guidelines]] for more de
 
 ## Support
 
-- **Have questions or feedback?** Check our [[FAQ]] or open an issue.
-- **Contact us** at [miho.dnl@gmail.com](mailto:miho.dnl@gmail.com).
+- **Have questions or feedback?** Check the [[FAQ]] or open an issue.
+- **Contact me** at [miho.dnl@gmail.com](mailto:miho.dnl@gmail.com).
 
 ## License
 
-To be uploaded.
+This project is licensed under the MIT License—see the [LICENSE](https://github.com/Dubbie/diablo2-parser/blob/main/LICENSE) file for details.
 
 ## Acknowledgments
 
 - Thanks to the Project Diablo 2 community for their ongoing support.
 - Thanks to **Saesa** for keeping me motivated, and helping with general D2 knowledge.
-- Thanks to **HalfCrimp** for helping data structures.
+- Thanks to **HalfCrimp** for helping with data structures.
