@@ -13,12 +13,8 @@ Welcome to the **Diablo 2 Parser** wiki! This project is a comprehensive tool de
 - **Getting Started**
   - [[Installation Guide]]
   - [[Usage Instructions]]
-- **Features**
-  - [[Item Parsing]]
-  - [[Stat Display Logic]]
-  - [[Build Planner]]
 - **Technical Documentation**
-  - [[Parsing Items]]
+  - [[Item Parsing]]
   - [[Displaying Parsed Stats]]
 - **Support**
   - [[FAQ]]
